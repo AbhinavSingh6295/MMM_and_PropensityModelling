@@ -1,0 +1,11 @@
+# virtual environment
+trivago_project/
+.venv/
+# python / jupyter
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+# raw Claude Code session exports
+2026-*.txt
+# exclude the deck folder
+deck/
